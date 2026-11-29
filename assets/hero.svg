@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-label="Terminal de adrybyte">
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="880" height="320" rx="14" fill="#0D1117"/>
+  <rect x="1" y="1" width="878" height="318" rx="14" fill="url(#glow)" opacity="0.5"/>
+  <rect x="1" y="1" width="878" height="318" rx="14" fill="none" stroke="#30363D" stroke-width="2"/>
+
+  <path d="M1 44 H879" stroke="#30363D" stroke-width="1"/>
+
+  <circle cx="26" cy="23" r="6" fill="#FF5F56"/>
+  <circle cx="46" cy="23" r="6" fill="#FFBD2E"/>
+  <circle cx="66" cy="23" r="6" fill="#27C93F"/>
+
+  <text x="440" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8B949E">adrybyte@dev — ~/profile</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">
+    <text x="34" y="84" fill="#10B981">adrybyte@dev ~ $</text>
+    <text x="186" y="84" fill="#C9D1D9">whoami</text>
+
+    <text x="34" y="116" fill="#38BDF8">vibecoder · AI-assisted developer</text>
+
+    <text x="34" y="160" fill="#10B981">adrybyte@dev ~ $</text>
+    <text x="186" y="160" fill="#C9D1D9">cat stack.json</text>
+
+    <text x="34" y="192" fill="#C9D1D9">{</text>
+    <text x="58" y="218" fill="#8B949E">"languages"</text>
+    <text x="164" y="218" fill="#C9D1D9">: [</text>
+    <text x="190" y="218" fill="#38BDF8">"TypeScript"</text>
+    <text x="296" y="218" fill="#C9D1D9">, </text>
+    <text x="312" y="218" fill="#38BDF8">"Python"</text>
+    <text x="392" y="218" fill="#C9D1D9">, </text>
+    <text x="408" y="218" fill="#38BDF8">"JavaScript"</text>
+    <text x="524" y="218" fill="#C9D1D9">],</text>
+    <text x="58" y="244" fill="#8B949E">"mode"</text>
+    <text x="118" y="244" fill="#C9D1D9">: </text>
+    <text x="134" y="244" fill="#10B981">"ship fast, stay curious"</text>
+    <text x="34" y="270" fill="#C9D1D9">}</text>
+
+    <text x="34" y="300" fill="#10B981">adrybyte@dev ~ $</text>
+    <rect x="186" y="288" width="10" height="16" fill="#38BDF8"/>
+  </g>
+</svg>
